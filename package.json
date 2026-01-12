@@ -6,7 +6,7 @@
   "icon": "assets/extension-icon.png",
   "author": "manu-xo5",
   "platforms": [
-    "macOS",
+    "macOS"
   ],
   "categories": [
     "Productivity",
@@ -22,6 +22,7 @@
       "preferences": [
         {
           "name": "searchPath",
+          "title": "Search Path",
           "label": "Search Path",
           "type": "directory",
           "required": false,
