@@ -1,13 +1,12 @@
 {
   "$schema": "https://www.raycast.com/schemas/extension.json",
-  "name": "project-browser",
+  "name": "rayflow",
   "title": "Project Browser",
   "description": "Simple fzf-like browser for /Projects/* directories",
   "icon": "assets/extension-icon.png",
-  "author": "mrcherry012",
+  "author": "manu-xo5",
   "platforms": [
     "macOS",
-    "Windows"
   ],
   "categories": [
     "Productivity",

@@ -1,4 +1,4 @@
-# Project Browser
+# Ray Flow
 
 Simple fzf-like browser for /Projects/* directories
 
